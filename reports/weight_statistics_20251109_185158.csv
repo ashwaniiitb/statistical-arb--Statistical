@@ -1,0 +1,5 @@
+Dataset,Strategy,S1_Wt_Mean,S1_Wt_Std,S1_Wt_Min,S1_Wt_Max,S2_Wt_Mean,S2_Wt_Std,S2_Wt_Min,S2_Wt_Max
+Data1,Static,1.0,0.0,1.0,1.0,-1.0,0.0,-1.0,-1.0
+Data1,Dynamic_BetaAdjusted,0.6893844604145162,0.12467613740235668,0.5490855960504277,1.0,-1.0,0.0,-1.0,-1.0
+Data2,Static,1.0,0.0,1.0,1.0,-1.0,0.0,-1.0,-1.0
+Data2,Dynamic_BetaAdjusted,0.6832166634852628,0.1071082794118886,0.5784836012951448,1.0,-1.0,0.0,-1.0,-1.0
